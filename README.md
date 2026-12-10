@@ -1,15 +1,17 @@
-# deskbar
+# Corvo
 
-A floating top bar for Windows with your clock, music, system stats, calendar and recent apps, styled your way.
+Corvo makes your Windows desktop yours: a floating top bar with your clock, music, system stats and calendar, live wallpapers, desktop widgets, a glass sidebar, and Nova, a voice assistant that runs your PC for you.
 
 ## Download
 
-**[Download deskbar for Windows](https://github.com/xxBobbyTheRizzlerxx/deskbar-releases/releases/latest/download/deskbar-setup.exe)** (Windows 10 and 11)
+**[Download Corvo for Windows](https://github.com/corvodesktop/corvo-releases/releases/latest/download/corvo-setup.exe)** (Windows 10 and 11)
 
-Run `deskbar-setup.exe` and follow the steps. deskbar isn't code-signed yet, so Windows may show "Windows protected your PC": click **More info**, then **Run anyway**.
+Or get it from the Microsoft Store, or at [corvodesktop.com](https://corvodesktop.com).
 
-After that deskbar keeps itself up to date.
+Run `corvo-setup.exe` and follow the steps. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+
+After that Corvo keeps itself up to date.
 
 ## What's new
 
-See the [releases page](https://github.com/xxBobbyTheRizzlerxx/deskbar-releases/releases).
+See the [releases page](https://github.com/corvodesktop/corvo-releases/releases).
