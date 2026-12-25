@@ -1,17 +1,9 @@
 # Corvo
 
-Corvo makes your Windows desktop yours: a floating top bar with your clock, music, system stats and calendar, live wallpapers, desktop widgets, a glass sidebar, and Nova, a voice assistant that runs your PC for you.
+Corvo is a notch for Windows with an assistant that actually does things: Nova opens apps, sets timers, controls your music and shows you where to click. It comes with live wallpapers, desktop widgets and a glass sidebar.
 
-## Download
+## Get Corvo
 
-**[Download Corvo for Windows](https://github.com/corvodesktop/corvo-releases/releases/latest/download/corvo-setup.exe)** (Windows 10 and 11)
+**[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9N9PFQ05NC8F)** (Windows 10 and 11)
 
-Or get it from the Microsoft Store, or at [corvodesktop.com](https://corvodesktop.com).
-
-Run `corvo-setup.exe` and follow the steps. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
-
-After that Corvo keeps itself up to date.
-
-## What's new
-
-See the [releases page](https://github.com/corvodesktop/corvo-releases/releases).
+More at [corvodesktop.com](https://corvodesktop.com). The files on this page are wallpapers that Corvo downloads by itself.
